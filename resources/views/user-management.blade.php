@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="bootstrap.css">
 </head>
 <body>
+    @extends('layouts.app')
+    @section('content')
     <br>
     <div class="judul" align="center">
         <h1>User Management</h1>
@@ -30,5 +32,6 @@
         </tr>
     @endforeach
     </table>
+@endsection
 </body>
 </html>

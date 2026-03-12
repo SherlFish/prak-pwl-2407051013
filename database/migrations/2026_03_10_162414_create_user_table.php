@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('npm');
-            $table->foreignID('keals_id')->constrained('kelas');
+            $table->foreignID('kelas_id')->constrained('kelas');
             $table->timestamps();
         });
     }
