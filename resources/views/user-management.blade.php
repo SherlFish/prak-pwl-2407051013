@@ -68,9 +68,8 @@
                             <label for="kelas_id" class="form-label">Kelas</label>
                             <select class="form-select" id="kelas_id" name="kelas_id">
                                 @foreach ($kelas as $k)
-                                <option value="{{ $k->id }}" {{ $k->id == $user->kelas_id ? 'selected' : '' }}>
-                                    {{ $k->nama_kelas }}
-                                </option>
+                                    <option value="{{ $k->id }}" {{ $k->id == $user->kelas_id ? 'selected' : '' }}>
+                                        {{ $k->nama_kelas }}</option>
                                 @endforeach
                             </select>
                         </div>
